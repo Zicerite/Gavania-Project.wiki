@@ -1,0 +1,19 @@
+Gavania has a huge variety of classes, totaling 15 classes with 13 being completed for the most part.
+
+The Classes are as follows:
+* Swordsman 
+* Mage 
+* Archer 
+* Thief 
+* Beast 
+* Automation 
+* Deity 
+* Reaper 
+* Gunman 
+* Synergist 
+* Bard (Upcoming) 
+* Dragon-Knight 
+* Insect (Upcoming) 
+* Archangel 
+* Archdemon 
+
