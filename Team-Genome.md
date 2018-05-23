@@ -1,0 +1,1 @@
+Team Genome is an organisation introduced to the player at the start of the story. Their aim is to rule the world through power and money. Initially they seem friendly towards the player until the player begins to uncover their secrets.
