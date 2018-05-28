@@ -5,7 +5,7 @@ Description: An overall, all-around class with the tools to take on most situati
 1. Skill damage
 1. Defense
 1. Support
-1. Elemental variety
+1. Elemental Variety
 
 
 **Swordsman has average:**
@@ -16,3 +16,5 @@ Description: An overall, all-around class with the tools to take on most situati
 **Swordsman has below average:**
 1. Anti-Support
 1. Mobility
+
+More info to come later...
