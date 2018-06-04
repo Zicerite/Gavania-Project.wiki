@@ -23,7 +23,7 @@ Quick Summery: An overall, all-around class with the tools to take on most situa
 
 **Combat Notes:**
 
-TBA
+Swordsman overall average stats makes this class the most balanced class, allowing them to take on any situation to some degree of success, but have to keep in mind what few flaws they have. Swordsman can't really play defensively from a long distance, due to their moveset mainly focusing on close to mid range combat. They have a projectile, Sword Beam, which is where most of their Mana Regen comes from, as well as HP Regen, if they have the Yryn-1 rune active, however its only a medium ranged projectile. Swordsman's main flaw, as mentioned previously, is their lack of defense against ranged targets. Their slightly below average speed also makes it difficult to close in on long ranged enemies. However, their close ranged defensive skills far outweigh their long ranged defenses. 
 
 ------------------------------------------------------------
 
