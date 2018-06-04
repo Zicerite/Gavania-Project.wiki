@@ -84,3 +84,36 @@ Formula: x + (y), where x = base, and y = amount gained per level up
 * Agility: 0 + (0)
 * Dice: 10 + (0)
 
+------------------------------------------------------------
+
+_**Runes:**_
+
+_Alby:_
+
+Alby 1: Burning Winds: Fires off 2x projectiles that ignite targets. Ignition: 2 seconds.
+Alby 2: Adds piercing damage to Hilt hit.
+Alby 3: Adds fire damage to Sword Spin (Both mid-air and grounded).
+
+_Xync:_
+
+Xync 1: Adds a 1 second invincibility to Sword Fury.
+Xync 2: Adds a 1 second invincibility to Sword Beam and Gale Blade.
+Xync 3: Adds a 2 second invincibility to Plate Up.
+
+_Yryn:_
+
+Yryn 1: Sword Beam grants HP Regen 2 for 8 seconds.
+Yryn 2: Hilt Hit grants HP Regen 2 for 6 seconds.
+Yryn 3: Fixed 10% chance of healing a percent of max mana when dealing damage. Mana healed is 10% of the Dice attribute stat. (ie: 10 Dice heals 1% Mana).
+
+_Nrik:_
+
+Nrik 1: When below 25% HP, caster gains +40 Agility, as well as deal 15% more damage.
+Nrik 2: Causes Sword Fury to hit 6 times rather than 3.
+Nrik 3: Gain 15% damage resistance when the caster is at 100 Tech.
+
+_Araw:_
+
+N/A
+
+------------------------------------------------------------
