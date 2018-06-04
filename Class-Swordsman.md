@@ -33,15 +33,28 @@ Swordsman can't really play defensively from a long distance, due to their moves
 
 _Playing Offensively_
 
+The Skills:
 Swordsman has the standard number of damaging skills, being 6. 2 of which are damage/healing, and 2 of which are damage/support.
-First one is Sword Spin. This is an AOE attack that acts differently, depending on whether or not the caster is in the air, or on the ground. If casted on the ground, the skill will deal a single powerful hit around the caster, which knocks enemies back. If casted in the air, the caster goes upward, dealing repeated damage. Sword Fury deals repeated damage to enemies in front of the caster. This skill causes hitstun, allowing the swordsman to keep their targets in place. This skill should be mainly used to start combos, such as "Sword Fury -> Mid-air Sword Spin -> _any other skill_". It is recommended  that Nrik-2 is equipped, since that will allow Sword Fury to hit 6 times rather than 3. Sword Beam doesn't deal too much damage, but what it lacks in damage, is the healing. Sword Beam is able to grant Mana Regen, Mana Degen, as well as HP Regen, but it grants HP Regen if Yryn-1 is set. This is also one of the shortest ranged projectiles, so its not useful in long ranged combat. Burning Blade is a skill that ignites enemies in front of the caster at mid-range, as well as a chance to cause a defense debuff to the targets. This skill is also has one of the longest lasting ignition durations, being 6 seconds. Blood Slash a mid-ranged attack that drains HP. Hp drained is increased per enemy hit. It is only recommended to use this skill when facing large groups of enemies, due to the 25 second cooldown it has. Gale Blade is able to launch a weak, medium ranged projectile forward that causes knockback, on top of the swinging hitbox it has in front of the caster.
-
+First one is Sword Spin. This is an AOE attack that acts differently, depending on whether or not the caster is in the air, or on the ground. If casted on the ground, the skill will deal a single powerful hit around the caster, which knocks enemies back. If casted in the air, the caster goes upward, dealing repeated damage. Sword Fury deals repeated damage to enemies in front of the caster. This skill causes hitstun, allowing the swordsman to keep their targets in place. This skill should be mainly used to start combos, such as "Sword Fury -> Mid-air Sword Spin -> _any other skill_". It is recommended  that Nrik-2 is equipped, since that will allow Sword Fury to hit 6 times rather than 3. Sword Beam doesn't deal too much damage, but what it lacks in damage, is the healing. Sword Beam is able to grant Mana Regen, Mana Degen, as well as HP Regen, but it grants HP Regen if Yryn-1 is set. This is also one of the shortest ranged projectiles, so its not useful in long ranged combat. Burning Blade is a skill that ignites enemies in front of the caster at mid-range, as well as a chance to cause a defense debuff to the targets. This skill is also has one of the longest lasting ignition durations, being 6 seconds. Blood Slash a mid-ranged attack that drains HP. Hp drained is increased per enemy hit. It is only recommended to use this skill when facing large groups of enemies, due to the 25 second cooldown it has. Gale Blade is able to launch a weak, medium ranged projectile forward that causes knockback, on top of the swinging hitbox it has in front of the caster. Casting in mid-air launches the caster in mid-air a somewhat small amount, while also granting speed 1 to the caster. This is the main way the caster can get around "quickly". Using Alby-1 allows this skill to also launch out 2 flaming projectiles, which adds to the damage, especially at point blank range. 
 
 _Playing Defensively_
 
 Swordsman has 2 defensive skills, however they are some of the more optimal of the defensive skills on the server.
 Plate Up is one of the better overall defensive skills, since it has a base of +25.5% and a max of +75% damage reduction at max level. Lasting only 8 seconds, but has a cooldown of 20, allowing Swordsman to play a tank, and soak up all the damage. This however comes at the cost of causing slowness 3, making their already below average mobility, worst.
 Mega Guard is the other defensive skill. While not as strong as Plate Up, being 15.25% and a max of 40% damage reduction, it also affects nearby allies, while also gaining 3 tech per ally affected to the caster. Also lasts 20 seconds. This skill is debatably the better of the 2 skills, since it gives the caster tech, and affects allies. Swordsmans should bait in their targets, so that they can fight in close range, since swordsman is not capable of defending against long ranged targets. 
+
+_Playing Support_
+
+Swordsman has 2 support skills, being Hilt Hit, and Battle Preparations. 
+Hilt Hit simply stuns a single target in front of the caster for 1 second. Hilt Hit however, has a unique property that breaks the Absorb and Invincibility of their target. If this happens, the target will get stunned for 3 seconds. For a skill that only has a 10 second cooldown, that is pretty good. Battle Preparations is one of the best "ultimate" support skills, as it grants a Damage and Defense buff, as well as healing HP, Mana, and Tech to the caster and nearby allies.
+Hilt Hit is best as a combo starter, as well as, well, the only anti-invincibility skill. It is also a decent source of HP Regen 2 if Yryn-2 is on.
+
+_The Passives_
+
+Swordsman's passives are all HP conditioned passives, meaning they only activate when withing certain HP percent parameters. With 2 of the passives only being active above 90% and 100% HP, it is advised to stay defensive when at very high HP.
+Just a Scratch gives HP Regen 2 when above 90% HP.
+Glancing Hit grants the caster a 50% damage reduction at 100% HP.
+Injured Boost makes the caster deal 10% more damage, and take 10% less damage when below 30% HP.
 
 ------------------------------------------------------------
 
