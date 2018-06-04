@@ -23,7 +23,23 @@ Quick Summery: An overall, all-around class with the tools to take on most situa
 
 **Combat Notes:**
 
-Swordsman overall average stats makes this class the most balanced class, allowing them to take on any situation to some degree of success, but have to keep in mind what few flaws they have. Swordsman can't really play defensively from a long distance, due to their moveset mainly focusing on close to mid range combat. They have a projectile, Sword Beam, which is where most of their Mana Regen comes from, as well as HP Regen, if they have the Yryn-1 rune active, however its only a medium ranged projectile. Swordsman's main flaw, as mentioned previously, is their lack of defense against ranged targets. Their slightly below average speed also makes it difficult to close in on long ranged enemies. However, their close ranged defensive skills far outweigh their long ranged defenses. 
+_Summery:_
+
+Swordsman overall average stats makes this class the most balanced class, allowing them to take on any situation to some degree of success, but have to keep in mind what few flaws they have. 
+
+_Their notable flaws:_
+
+Swordsman can't really play defensively from a long distance, due to their moveset mainly focusing on close to mid range combat. They have a projectile, Sword Beam, which is where most of their Mana Regen comes from, as well as HP Regen, if they have the Yryn-1 rune active, however its only a medium ranged projectile. Their slightly below average speed also makes it difficult for them to close in on long ranged enemies. However, their close ranged defensive skills far outweigh their long ranged defenses. 
+
+_Playing Offensively_
+
+TBA
+
+_Playing Defensively_
+
+Swordsman has 2 defensive skills, however they are some of the more optimal of the defensive skills on the server.
+Plat Up is one of the better overall defensive skills, since it has a base of +25.5% and a max of +75% damage reduction at max level. Lasting only 8 seconds, but has a cooldown of 20, allowing Swordsman to play a tank, and soak up all the damage. This however comes at the cost of causing slowness 3, making their already below average mobility, worst.
+Mega Guard is the other defensive skill. While not as strong as Plate Up, being 15.25% and a max of 40% damage reduction, it also affects nearby allies, while also gaining 3 tech per ally affected to the caster. Also lasts 20 seconds. This skill is debatably the better of the 2 skills, since it gives the caster tech, and affects allies.
 
 ------------------------------------------------------------
 
