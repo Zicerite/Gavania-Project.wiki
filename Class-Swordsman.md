@@ -1,4 +1,4 @@
-Description: An overall, all-around class with the tools to take on most situations. It has average damage, great defense, standard healing, and overall a great teammate to have. Swordsman doesn't have any high advantages, nor disadvantages. 
+Quick Summery: An overall, all-around class with the tools to take on most situations. It has average damage, great defense, standard healing, and overall a great teammate to have. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
 
 **Swordsman has slightly above average:**
 1. Melee Damage
@@ -17,4 +17,12 @@ Description: An overall, all-around class with the tools to take on most situati
 1. Anti-Support
 1. Mobility
 
-More info to come later...
+------------------------------------------------------------
+
+**Combat Notes:**
+
+TBA
+
+**Notes from the Owner, and Combat Designer, Vgmusz:**
+
+Swordsman was built to be a beginner class, but with elements that pros can utilize. Swordsman is not too difficult to use due to how basic the class is overall. Long term however, it is a class you can have a lot of fun with if you can get good at it. I suppose all classes are like that, but with swordsman, you can take basic attacks, and do some interesting things with them; more specifically, when it comes to fighting in the air. I wanted to make a class to set the standard for the rest of the classes, so I just went straight in the middle for most of swordsman stats, but with more positives than negatives, so that it was more viable to use.
