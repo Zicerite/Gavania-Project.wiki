@@ -1,4 +1,4 @@
-Quick Summery: An overall, all-around class with the tools to take on most situations. It has average damage, defense, and healing. Swordsman is overall a great teammate to have, due to their well-roundness in combat. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
+**Quick Summery:** An overall, all-around class with the tools to take on most situations. It has average damage, defense, and healing. Swordsman is overall a great teammate to have, due to their well-roundness in combat. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
 
 ------------------------------------------------------------
 
@@ -21,7 +21,7 @@ Quick Summery: An overall, all-around class with the tools to take on most situa
 
 ------------------------------------------------------------
 
-**Combat Notes:**
+_**Combat Notes:**_
 
 _Summery:_
 
@@ -33,16 +33,18 @@ Swordsman can't really play defensively from a long distance, due to their moves
 
 _Playing Offensively_
 
-TBA
+Swordsman has the standard number of damaging skills, being 6. 2 of which are damage/healing, and 2 of which are damage/support.
+First one is Sword Spin. This is an AOE attack that acts differently, depending on whether or not the caster is in the air, or on the ground. If casted on the ground, the skill will deal a single powerful hit around the caster, which knocks enemies back. If casted in the air, the caster goes upward, dealing repeated damage. Sword Fury deals repeated damage to enemies in front of the caster. This skill causes hitstun, allowing the swordsman to keep their targets in place. This skill should be mainly used to start combos, such as "Sword Fury -> Mid-air Sword Spin -> _any other skill_". It is recommended  that Nrik-2 is equipped, since that will allow Sword Fury to hit 6 times rather than 3. Sword Beam doesn't deal too much damage, but what it lacks in damage, is the healing. Sword Beam is able to grant Mana Regen, Mana Degen, as well as HP Regen, but it grants HP Regen if Yryn-1 is set. This is also one of the shortest ranged projectiles, so its not useful in long ranged combat. Burning Blade is a skill that ignites enemies in front of the caster at mid-range, as well as a chance to cause a defense debuff to the targets. This skill is also has one of the longest lasting ignition durations, being 6 seconds. Blood Slash a mid-ranged attack that drains HP. Hp drained is increased per enemy hit. It is only recommended to use this skill when facing large groups of enemies, due to the 25 second cooldown it has. Gale Blade is able to launch a weak, medium ranged projectile forward that causes knockback, on top of the swinging hitbox it has in front of the caster.
+
 
 _Playing Defensively_
 
 Swordsman has 2 defensive skills, however they are some of the more optimal of the defensive skills on the server.
-Plat Up is one of the better overall defensive skills, since it has a base of +25.5% and a max of +75% damage reduction at max level. Lasting only 8 seconds, but has a cooldown of 20, allowing Swordsman to play a tank, and soak up all the damage. This however comes at the cost of causing slowness 3, making their already below average mobility, worst.
-Mega Guard is the other defensive skill. While not as strong as Plate Up, being 15.25% and a max of 40% damage reduction, it also affects nearby allies, while also gaining 3 tech per ally affected to the caster. Also lasts 20 seconds. This skill is debatably the better of the 2 skills, since it gives the caster tech, and affects allies.
+Plate Up is one of the better overall defensive skills, since it has a base of +25.5% and a max of +75% damage reduction at max level. Lasting only 8 seconds, but has a cooldown of 20, allowing Swordsman to play a tank, and soak up all the damage. This however comes at the cost of causing slowness 3, making their already below average mobility, worst.
+Mega Guard is the other defensive skill. While not as strong as Plate Up, being 15.25% and a max of 40% damage reduction, it also affects nearby allies, while also gaining 3 tech per ally affected to the caster. Also lasts 20 seconds. This skill is debatably the better of the 2 skills, since it gives the caster tech, and affects allies. Swordsmans should bait in their targets, so that they can fight in close range, since swordsman is not capable of defending against long ranged targets. 
 
 ------------------------------------------------------------
 
-**Notes from the Owner, and Combat Designer, Vgmusz:**
+_**Notes from the Owner, and Combat Designer, Vgmusz:**_
 
 Swordsman was built to be a beginner class, but with elements that pros can utilize. Swordsman is not too difficult to use due to how basic the class is overall. Long term however, it is a class you can have a lot of fun with if you can get good at it. I suppose all classes are like that, but with swordsman, you can take basic attacks, and do some interesting things with them; more specifically, when it comes to fighting in the air. I wanted to make a class to set the standard for the rest of the classes, so I just went straight in the middle for most of swordsman stats, but with more positives than negatives, so that it was more viable to use.
