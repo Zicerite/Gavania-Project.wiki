@@ -63,3 +63,24 @@ _**Notes from Server Owner, and Combat Designer, Vgmusz:**_
 Swordsman was built to be a beginner class, but with elements that pros can utilize. Swordsman is not too difficult to use due to how basic the class is overall. Long term however, it is a class you can have a lot of fun with if you can get good at it. I suppose all classes are like that, but with swordsman, you can take basic attacks, and do some interesting things with them; more specifically, when it comes to fighting in the air. I wanted to make a class to set the standard for the rest of the classes, so I just went straight in the middle for most of swordsman stats, but with more positives than negatives, so that it was more viable to use. This class seems to be good at combos, as well as escaping combos, that is, if you are skilled enough to pull either off ;)
 
 Here is my Rune Build: Alby-1, Xync-2, Yryn-1, Nrik-2
+
+------------------------------------------------------------
+
+_Base Stats:_ 
+
+Formula: x + (y), where x = base, and y = amount gained per level up
+
+* Health: 20
+* Mana: 20
+* Mana Regen: 1.1/s
+* Base Speed: +7%
+* Vitality: 6.1 + (1.1)
+* Spirit: 6.1 + (1.1)
+* Aquatia: 0 + (0)
+* Strength: 10.125 + (1.125)
+* Intelligence: 10.125 + (1.125)
+* Endurance: 15 + (0)
+* Willpower: 15 + (0)
+* Agility: 0 + (0)
+* Dice: 10 + (0)
+
