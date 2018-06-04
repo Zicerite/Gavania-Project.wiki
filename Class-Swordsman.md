@@ -1,4 +1,4 @@
-Quick Summery: An overall, all-around class with the tools to take on most situations. It has average damage, great defense, standard healing, and overall a great teammate to have. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
+Quick Summery: An overall, all-around class with the tools to take on most situations. It has average damage, defense, and healing. Swordsman is overall a great teammate to have, due to their well-roundness in combat. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
 
 ------------------------------------------------------------
 
