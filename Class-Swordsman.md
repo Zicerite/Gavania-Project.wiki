@@ -56,9 +56,9 @@ Hilt Hit is best as a combo starter, as well as, well, the only anti-invincibili
 * _The Passives_
 
 Swordsman's passives are all HP conditioned passives, meaning they only activate when withing certain HP percent parameters. With 2 of the passives only being active above 90% and 100% HP, it is advised to stay defensive when at very high HP.
-Just a Scratch gives HP Regen 2 when above 90% HP.
-Glancing Hit grants the caster a 50% damage reduction at 100% HP.
-Injured Boost makes the caster deal 10% more damage, and take 10% less damage when below 30% HP.
+* Just a Scratch gives HP Regen 2 when above 90% HP.
+* Glancing Hit grants the caster a 50% damage reduction at 100% HP.
+* Injured Boost makes the caster deal 10% more damage, and take 10% less damage when below 30% HP.
 
 ------------------------------------------------------------
 
