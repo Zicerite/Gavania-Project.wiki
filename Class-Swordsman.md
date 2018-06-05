@@ -29,11 +29,11 @@ Swordsman overall average stats makes this class the most balanced class, allowi
 
 * _Their Advantages:_
 
-null
+Swordsman is best at close to mid-range, as that is where the majority of their skills reach. They are best playing defense at close range. Their close ranged defensive skills far outweigh their long ranged defenses, as Swordsman has 2 defensive skills that mainly effect the caster. They have a good combo game, with primarily 2 combo starters, those being Sword Fury and Hilt Hit. Swordsman is the only class that has a skill that can break invincibility and the absorb statuses, via Hilt Hit.
 
 * _Their flaws:_
 
-Swordsman can't really play defensively from a long distance, due to their moveset mainly focusing on close to mid range combat. They have a projectile, Sword Beam, which is where most of their Mana Regen comes from, as well as HP Regen, if they have the Yryn-1 rune active, however its only a medium ranged projectile. Their slightly below average speed also makes it difficult for them to close in on long ranged enemies. However, their close ranged defensive skills far outweigh their long ranged defenses. 
+Swordsman can't really play defensively from a long distance, due to their moveset mainly focusing on close to mid range combat. They have a projectile, Sword Beam, which is where most of their Mana Regen comes from, as well as HP Regen, if they have the Yryn-1 rune active, however its only a medium ranged projectile. Their slightly below average speed also makes it difficult for them to close in on long ranged enemies. 
 
 * _Playing Offensively_
 
