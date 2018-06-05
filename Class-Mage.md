@@ -1,5 +1,5 @@
 **Quick Summery:**  
-
+Mages are a DPS class with a great amount of healing. Has a good amount of everything, but are best at mixing offensive and defense.
 ------------------------------------------------------------
 
 **Mage has above average:**
@@ -17,7 +17,6 @@
 1. Anti-Support
 1. Mobility
 
-
 **Mage has below average:**
 1. Melee Damage
 
@@ -27,15 +26,15 @@ _**Combat Notes:**_
 
 * _Summery:_
 
-Mage
+Mage is a mid to long range class that focuses more on damage and healing. Mages have a great reach, and combined with their elemental variety, makes this class a great combat viable class. Mage has far more pros than cons overall, however mage does better in PVP than PVE due to their passives being more PVP orientated. 
 
 * _Their Advantages:_
 
-Mage 
+Mage's key advantage is their high skill damage, elemental variety, and their healing and reach. This class is primarily a DPS class, with some survivalbility from their own healing. Mage has the fastest mana regeneration per second, being 2. Mage also has the most mana out of any class, allowing them to cast out more skills. Their L click attack, despite being weak in damage, allows mana draining, which allows mages to quickly get back mana when facing large groups of enemies. Debatabley, their defensive skills are good, as only 2/3 of their defensive skills cost tech, and are the only skills that cost tech, allowing for easy defenses when needed. Mages are one of the best healers, as they are able to heal a lot of HP, and a very small amount of mana when needed. Mages are able to cure all negative potion effects from themselves and nearby allies, as well as extinguish flames with their healing skills. Mages also have an overall good Speed buff giving skill as well. One of their passives grant for Mana Regen 2 to themselves and nearby allies when dealing water damage. Although this is more useful for the allies than the caster.
 
 * _Their flaws:_
 
-Mage 
+The biggest flaw mage has is in their passives. Half of their passives are only triggered if they get hit from a specific element, those being Fire, Thunder. One of their other passives only buffs water damage if the mage is in water. Without a primary water type projectile, the use of this passive is limited. Mage has the weakest L click skill in terms of damage. Their R click skill is flawed, as it costs 4% mana to use. This one gets slightly less viable as levels go on, but can be remedied with a high Spirit attribute value. 
 
 * _Playing Offensively_
 
