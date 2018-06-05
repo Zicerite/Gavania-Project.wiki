@@ -2,22 +2,24 @@
 
 ------------------------------------------------------------
 
-**Mage has slightly above average:**
-1. Melee Damage
-1. Skill damage
-1. Defense
-1. Support
+**Mage has above average:**
+
+1. Skill Damage
 1. Elemental Variety
-
-
-**Mage has average:**
 1. Healing
 1. Reach
 
+**Mage has slightly above average:**
+1. Support
 
-**Mage has slightly below average:**
+**Mage has average:**
+1. Defense
 1. Anti-Support
 1. Mobility
+
+
+**Mage has below average:**
+1. Melee Damage
 
 ------------------------------------------------------------
 
