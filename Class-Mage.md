@@ -1,5 +1,5 @@
-**Quick Summery:**  
-Mages are a DPS class with a great amount of healing. Has a good amount of everything, but are best at mixing offensive and defense.
+**Quick Summery:** Mages are a DPS class with a great amount of healing. Has a good amount of everything, but are best at mixing offensive and defense.
+
 ------------------------------------------------------------
 
 **Mage has above average:**
@@ -34,24 +34,27 @@ Mage's key advantage is their high skill damage, elemental variety, and their he
 
 * _Their flaws:_
 
-The biggest flaw mage has is in their passives. Half of their passives are only triggered if they get hit from a specific element, those being Fire, Thunder. One of their other passives only buffs water damage if the mage is in water. Without a primary water type projectile, the use of this passive is limited. Mage has the weakest L click skill in terms of damage. Their R click skill is flawed, as it costs 4% mana to use. This one gets slightly less viable as levels go on, but can be remedied with a high Spirit attribute value. 
+The biggest flaw mage has is in their passives. Half of their passives are only triggered if they get hit from a specific element, those being Fire, Thunder. One of their other passives only buffs water damage if the mage is in water. Without a primary water type projectile, the use of this passive is limited. Mage has the weakest L click skill in terms of damage. Their R click skill is flawed, as it costs 4% mana to use. This one gets slightly less viable as levels go on, but can be remedied with a high Spirit attribute value. Mage doesn't really have much combos. Basically equip Nrik-1, and cast Fireball, then proceed with Thunderbolt and/or Frost. 
 
 * _Playing Offensively_
 
 The Skills:
-Mage has 
+Mage has the below average amount of offensive skills, being 4. The main benefit is that the 4 skills have completely different elements to them, and are completely different in execution. Fireball is mage's primary damaging skill. Its a ranged attack that explodes on contact that also ignites enemies that are hit. With Nrik-1, this skill also decreases damage resistance, allowing for even more damage when you use other damaging skills after it. Frost is a decent AOE skill that is primarily used to cause slowness to nearby enemies, good for getting enemies off of you and allowing you to get away. Gust has a large range, and is primarily for causing a lot of knockback, however it is also the skill mages will use to get around, as the skill causes speed, and launches the mage upward. Thunderbolt starts off weak, but does eventually become the strongest damaging skill for mages. With a huge range of 10 blocks, it is great for using at a distance. This skill is also the source of causing piercing damage, if equipped with Alby-3. Thunderbolt is able to stun, which is good for starting combos when it starts, if it even happens, as its based on chance. Terra shield is able to deal earth damage, and should be used when dealing with close ranged targets. 
 
 * _Playing Defensively_
 
-Mage has 
+Mage has 3 defensive skills. Barrier makes the caster invincible for 1 second, but can't attack while its up. This is perfect for building up tech, as the caster can still gain tech if they are hit when the barrier is up. Terra Shield is great for defending against close ranged targets, as it grants an Endurance and Willpower buff rather than straight up damage resistance. Because of this, using Thunderbolt while in this state is recommended, due to Willpower giving a small damage bonus to Thunder damage. Frost Shield is good against close, and ranged enemies, as this skill causes attackers to get Slowness. Since this skill is the cheaper of the 2 defensive skills, mages will more likely go for this one. Aerospeed is good for getting enemies off you you, as it deals a fair amount of knockback.
 
 * _Playing Support_
 
-Mage has
+Mage has the most skills that can cause slowness, being 4. Frost, Terra shield, Frost Shield, and R click that has Araw-2 enabled. This is primarily where most of mage's anti-support comes from. This means mage is really good at keeping enemies away, and keeping enemies close, at the same time, whenever they need to. Thunderbolt and R click that has Araw-3 is where mages are able to cause stun, however they are both based on chance. Fireball and R click with Araw-1 is where mage can cause ignition, though not for very long. Mage's Esuna skill allows for clearing negative potion effects from themselves and nearby allies. Aerospeed causes Speed for the caster and nearby allies, making traveling easy since it only has a cooldown, and no other resource costs. Gust allows mages to get to higher up places, but not far away places horizontally.
 
 * _The Passives_
 
-Mage's Passives
+Mage has 4 passives, but 2 of which rely on getting hit by an elemental attack. 
+* Eternal Fire increases fire damage if the caster is on fire.
+* Graceful Water increases water damage if the caster is in water.
+* Supercharged greatly increased thunder damage if they are hit with a thunder type attack for 4 seconds.
 
 ------------------------------------------------------------
 
@@ -59,17 +62,17 @@ _Base Stats:_
 
 Formula: x + (y), where x = base, and y = amount gained per level up
 
-* Health: 20
+* Health: 14
 * Mana: 20
-* Mana Regen: 1.1/s
-* Base Speed: +7%
-* Vitality: 6.1 + (1.1)
-* Spirit: 6.1 + (1.1)
-* Aquatia: 0 + (0)
-* Strength: 10.125 + (1.125)
-* Intelligence: 10.125 + (1.125)
-* Endurance: 15 + (0)
-* Willpower: 15 + (0)
+* Mana Regen: 2/s
+* Base Speed: +5%
+* Vitality: 1 + (1)
+* Spirit: 62 + (2)
+* Aquatia: 10 + (0)
+* Strength: 8 + (1)
+* Intelligence: 20.5 + (1.5)
+* Endurance: 0 + (0)
+* Willpower: 20 + (0)
 * Agility: 0 + (0)
 * Dice: 10 + (0)
 
@@ -85,27 +88,27 @@ _**Runes:**_
 
 _Alby:_
 
-* Alby 1: 
-* Alby 2: 
-* Alby 3: 
+* Alby 1: Fireball, Frost, Gust, and Thunderbolt deal additional damage, equal to the caster's Melee damage on their weapon.
+* Alby 2: Adds 7x projectiles to Frost and Gust that spawn around the caster.
+* Alby 3: Adds piercing damage to Thunderbolt.
 
 _Xync:_
 
-* Xync 1: 
-* Xync 2: 
-* Xync 3: 
+* Xync 1: Adds a 1 second invincibility to Cure and Esuna.
+* Xync 2: Adds a 1.5 second invincibility to Terra Shield and Frost Shield.
+* Xync 3: Grants a 20% damage reduction for 2 seconds after Barrier has ended.
 
 _Yryn:_
 
-* Yryn 1: Sword Beam grants HP Regen 2 for 8 seconds.
-* Yryn 2: Hilt Hit grants HP Regen 2 for 6 seconds.
-* Yryn 3: Fixed 10% chance of healing a percent of max mana when dealing damage. Mana healed is 10% of the Dice attribute stat. (ie: 10 Dice heals 1% Mana).
+* Yryn 1: 
+* Yryn 2: 
+* Yryn 3: 
 
 _Nrik:_
 
-* Nrik 1: When below 25% HP, caster gains +40 Agility, as well as deal 15% more damage.
-* Nrik 2: Causes Sword Fury to hit 6 times rather than 3.
-* Nrik 3: Gain 15% damage resistance when the caster is at 100 Tech.
+* Nrik 1: 
+* Nrik 2: 
+* Nrik 3: 
 
 _Araw:_
 
