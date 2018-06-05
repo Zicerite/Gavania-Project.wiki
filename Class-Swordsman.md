@@ -1,4 +1,4 @@
-**Quick Summery:** An overall, all-around class with the tools to take on most situations. It has average damage, defense, and healing. Swordsman is overall a great teammate to have, due to their well-roundness in combat. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
+**Quick Summery:** Swordsman overall average stats makes this class the most balanced class, allowing them to take on any situation to some degree of success, but have to keep in mind what few flaws they have. 
 
 ------------------------------------------------------------
 
@@ -25,7 +25,7 @@ _**Combat Notes:**_
 
 * _Summery:_
 
-Swordsman overall average stats makes this class the most balanced class, allowing them to take on any situation to some degree of success, but have to keep in mind what few flaws they have. 
+An overall, all-around class with the tools to take on most situations. It has average damage, defense, and healing. Swordsman is overall a great teammate to have, due to their well-roundness in combat. Swordsman doesn't have any high advantages, nor disadvantages, which is both a good and a bad thing as a whole. 
 
 * _Their Advantages:_
 
