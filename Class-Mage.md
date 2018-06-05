@@ -55,6 +55,7 @@ Mage has 4 passives, but 2 of which rely on getting hit by an elemental attack.
 * Eternal Fire increases fire damage if the caster is on fire.
 * Graceful Water increases water damage if the caster is in water.
 * Supercharged greatly increased thunder damage if they are hit with a thunder type attack for 4 seconds.
+* Mana Droplet grants Mana Regen 2 to nearby allies and the caster, when the caster deals Water Damage.
 
 ------------------------------------------------------------
 
@@ -100,15 +101,15 @@ _Xync:_
 
 _Yryn:_
 
-* Yryn 1: 
-* Yryn 2: 
-* Yryn 3: 
+* Yryn 1: Adds more healing dealt to Cure and Esuna.
+* Yryn 2: Heals a small amount of HP and Mana to the caster and allies when Aerospeed is casted.
+* Yryn 3: Fixed 5% chance to heal 1.1% HP when dealing damage.
 
 _Nrik:_
 
-* Nrik 1: 
-* Nrik 2: 
-* Nrik 3: 
+* Nrik 1: Enemies hit by Fireball get their defenses reduced by 20% for 3 seconds.
+* Nrik 2: Fixed 5% chance to dodge all incoming damage if the caster has a speed effect on them.
+* Nrik 3: Gain 2 mana per second when below 20% HP.
 
 _Araw:_
 
@@ -120,9 +121,9 @@ _Araw:_
 
 _**Notes from Server Owner, and Combat Designer, Vgmusz:**_
 
+Since I was going to make Mage after Swordsman, I wanted to make another beginner and pro friendly class. Mage is more well rounded than I originally thought it would end up being. Its good for offense, defense, and healing. This class is not a tank by any means, but it probably could be with a good armor set I suppose. I definitely more PVP friendly, though I don't really remember why I did that. Mage is actually the reason why the Stamina bar exists, since they were hurt the most from the manual dodging mechanic, which used to cost 5% of your total mana, then +5 more. I will admit that I may have made mage more practical of a class compared to most others, so uh, oops. Maybe some later patch I will address this.
 
-
-I recommend you play mage more
+I recommend you play mage more offensively, but at the same time, not wasting all of your mana on damaging, and save some for healing when you need to. A dry mage, is a dead mage. 
 
 Here is my Rune Build: Alby-3, Xync-1, Yryn-1, Nrik-1, Araw-3
 
