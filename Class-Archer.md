@@ -101,33 +101,33 @@ _**Runes:**_
 
 _Alby:_
 
-* Alby 1: 
-* Alby 2: 
-* Alby 3: 
+* Alby 1: Adds neutral piercing damage equal to the weapon's melee damage to Bomb Shot and Frost Shot.
+* Alby 2: Adds neutral piercing damage equal to the weapon's melee damage to Vampire Shot and Whirlwind Sweep.
+* Alby 3: Adds a damaging hitbox to Feinting Leap, which deals 3x the weapon's melee damage that spikes enemies downward.
 
 _Xync:_
 
-* Xync 1: 
-* Xync 2: 
-* Xync 3: 
+* Xync 1: Caster passively takes 10% less damage.
+* Xync 2: Adds a 2 second invincibility to Wildside.
+* Xync 3: Adds a 15% damage reduction buff to Quick Patch.
 
 _Yryn:_
 
-* Yryn 1: 
-* Yryn 2: 
-* Yryn 3: 
+* Yryn 1: Vampire Shot also heals 5 tech to the caster when it hits a target.
+* Yryn 2: Quick Patch heals additional HP.
+* Yryn 3: Heals 5% mana when Retreat is casted, for the caster. Gain 10 tech when casting Wildside, for the caster.
 
 _Nrik:_
 
-* Nrik 1: 
-* Nrik 2: 
-* Nrik 3: 
+* Nrik 1: Adds a 15% damage buff to Quick Patch.
+* Nrik 2: Caster passively gets a 10% damage and defense buff when at 100 Tech
+* Nrik 3: Gain 50 Agility when below 20% HP
 
 _Araw:_
 
-* Araw 1: 
-* Araw 2: 
-* Araw 3: 
+* Araw 1: Deals AOE damage within a small radius.
+* Araw 2: Deals damage to 1 enemy directly in front of the caster, and causing good knockback.
+* Araw 3: Deals damage to enemies in front of the caster.
 
 ------------------------------------------------------------
 
