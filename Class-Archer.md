@@ -133,10 +133,10 @@ _Araw:_
 
 _**Notes from Server Owner, and Combat Designer, Vgmusz:**_
 
--
+I had a few things in mind when I was going to make archer. First thing was to make it use a good variety of elements, and make it focus on ranged combat, while being very mobile. The second thing I had in mind was, that they have legs, and they will use them for combat in some way. Whirlwind Sweep is probably one of my favorite skills due to how many different ways to follow up on it, since its both a combo starter, and it just... invalidates many classes for a brief time. Something about cheesing out your enemies from a distance is quite satisfying. Fun Fact: Archer was used as a base for Gunman, another class that plays similarly to archer. 
 
-I recommend you play archer
+I recommend you play archer if you like the zoning play style. Attack from a distance, not up close and personal. If you like fast classes, then give this one a try.
 
-Here is my Rune Build: Alby-3, Xync-1, Yryn-1, Nrik-1, Araw-3
+Here is my Rune Build: Alby-3, Xync-1, Yryn-2, Nrik-1, Araw-2
 
 ------------------------------------------------------------
