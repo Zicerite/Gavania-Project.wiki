@@ -48,11 +48,11 @@ The biggest flaw Archer has is in their defense. The only way archers can get na
 
 * _Playing Offensively_
 
-Archer
+Archers must fight from a distance. You have now heard that 3 times now, so just making sure you read that. Archers have a weak close ranged game, so they are at their strongest when they are out of range from their targets. Archer's Whirlwind Sweep is able to cancel the cooldown of Rapid Shot, so if an archer has enough mana, they can do this combo: Rapid Shot -> Whirlwind Sweep -> Rapid Shot. Bomb Shot has good knockback, so its useful for knocking enemies off of platforms, or to get enemies off of you. Frost Shot could be used to keep enemies in place with its high tier slowness (in later levels) and its stunning capabilities. 
 
 * _Playing Defensively_
 
-Archer
+Archers have to uh... like they need to... um.... well... They just can't. Archers need to keep out of range of their targets. Archers should use their Whirlwind Sweep skill if enemies get close, as that sends enemies away in hitstun.
 
 * _Playing Support_
 
