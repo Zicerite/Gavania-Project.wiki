@@ -1,4 +1,4 @@
-**Quick Summery:** Thief is an all-around class, with a focus on damaging and supporting. Slightly harder class to use than the other basic classes, like Swordsman and Mage.
+**Quick Summery:** Thief is an all-around class, with a focus on damaging and supporting, along with having the best mana draining overall and the best dodge rate. Slightly harder class to use than the other basic classes, like Swordsman and Mage.
 
 ------------------------------------------------------------
 
@@ -26,11 +26,11 @@ _**Combat Notes:**_
 
 * _Summery:_
 
-Thief 
+Thief is a class that does well at offense, and support. Nearly all of thief's skills have, or have a chance to add, a support or an anti-support effect. Their quick cooldowns on their offensive skills allow for lots of damage output. They have plenty of ways to cause or grant a large variety of potion effects and statuses. Thief's are slightly fragile and lack much elemental variety however. 
 
 * _Their Advantages:_
 
-Thief 
+Thief is able to deal a lot of damage if they are willing to sacrifice their entire mana pool. All of thief's attacks have a cooldown of 6 seconds or less. Their tech costing skills are cheap, allowing tech to be easily available when needed. Thief's are able to easily get Mana Regeneration through one of their passives and Bandage Up with Yryn-1 on it, as well as a 2 mana per second, passive above 75% HP with Nrik-3. They are able to also easily drain mana via their Water Energies and Darker Energies passives, on top of Toxic Dart. Thief's have their dodge rate twice as high as all other classes, on top of having a couple skills able to turn the caster invisible, which increases dodge rate further. 
 
 * _Their flaws:_
 
