@@ -1,5 +1,3 @@
-COPIED AND PASTED, WIP COME BACK IN ABOUT 1 HOUR
-
 **Quick Summery:** Thief is an all-around class, with a focus on damaging and supporting. Slightly harder class to use than the other basic classes, like Swordsman and Mage.
 
 ------------------------------------------------------------
@@ -54,12 +52,10 @@ Thief
 
 Thief has 3 passives
 
-* Aerial bonus grants a 7.5& damage buff while in the air.
-* Offensive Cooldown grants a chance to decrease the cooldowns of all skills by 1 second when dealing damage.
-* Tactical Energies heals HP, Mana, and Tech every 3 seconds under certain conditions.
-* * When at max HP: heals mana
-* * When at max Mana: heals tech
-* * When at max Tech: heals HP
+* Stealth Bonus allows thief's to deal more damage while invisible. Bonus damage is doubled if crouching.
+* Darker Energies drains mana and heals the caster HP, each by a percent, when dealing Dark damage. As a bonus, thief's deal 10% more dark damage when invisible. They gain a 25 Dice bonus at night. 
+* Water Energies drains mana by a percent, and heals the caster tech, when dealing water damage. Thief's also deal slightly more water damage when in water. Thief's gain Mana Regen 1 when in water.
+* Evade Attack grants a chance to dodge incoming damage. This passive stacks with the global dodge chance.
 
 ------------------------------------------------------------
 
