@@ -5,7 +5,7 @@ The Classes are as follows:
 * [Mage](https://github.com/Zicerite/Gavania-Project/wiki/Class-Mage) 
 * [Archer](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archer) 
 * [Thief](https://github.com/Zicerite/Gavania-Project/wiki/Class-Thief) 
-* Beast 
+* [Beast](https://github.com/Zicerite/Gavania-Project/wiki/Class-Beast) 
 * Automation 
 * Deity 
 * Reaper 
