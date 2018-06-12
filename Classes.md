@@ -15,5 +15,5 @@ The Classes are as follows:
 * [Dargon-Knight](https://github.com/Zicerite/Gavania-Project/wiki/Class-Dragon-Knight) 
 * [Insect](https://github.com/Zicerite/Gavania-Project/wiki/Class-Insect) (Upcoming) 
 * [Archangel](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archangel) 
-* A[Archdemon](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archdemon) 
+* [Archdemon](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archdemon) 
 
