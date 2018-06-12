@@ -4,7 +4,7 @@ The Classes are as follows:
 * [Swordsman](https://github.com/Zicerite/Gavania-Project/wiki/Class-Swordsman) 
 * [Mage](https://github.com/Zicerite/Gavania-Project/wiki/Class-Mage) 
 * [Archer](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archer) 
-* Thief 
+* [Thief](https://github.com/Zicerite/Gavania-Project/wiki/Class-Thief) 
 * Beast 
 * Automation 
 * Deity 
