@@ -12,3 +12,6 @@ They are as follows: Fighter, Mage, Assassin, Archer, Paladin, Necromancer, Aero
 
 Vg decided that half of the classes he listed seemed too similar to something else, and decided to try an attempt at a class advancement system instead, with 5 classes being base classes.
 
+The Base classes were: Swordsman, Mage, Archer, Assassin, and Fighter.
+Once he started those, this officially begun version 0.0.1.
+
