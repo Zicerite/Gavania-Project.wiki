@@ -1,6 +1,6 @@
 ## This page is to store beta information, as well as to store removed or considered features.
 
-For Removed features: Check out this page
+For Removed features: [Check out this page](https://github.com/Zicerite/Gavania-Project/wiki/Removed-Features)
 
 Page created on June 30th 2018, of which was when version 0.4.3 was the latest version.
 
