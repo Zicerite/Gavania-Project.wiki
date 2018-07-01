@@ -15,3 +15,6 @@ Vg decided that half of the classes he listed seemed too similar to something el
 The Base classes were: Swordsman, Mage, Archer, Assassin, and Fighter.
 Once he started those, this officially begun version 0.0.1.
 
+Vg then started experimenting with Class Advancements, which would be the primary class gameplay element until their removal in 0.3 (Unknown Date).
+
+Fighter was removed in 0.1.0 (Unknown date), due to lack of a creative skill with SkillAPI at the time. Leaving with just the other 4 base classes.
