@@ -1,5 +1,7 @@
 ## This page has a list of features that were removed from the server. This page has been verified by the developers. 
 
+_**This page is not finished!**_
+
 **Classes:**
 
 Fighter - Removed due to lack of knowledge and creative ideas at the time involving SkillAPI. Removed in Version 0.1.0
