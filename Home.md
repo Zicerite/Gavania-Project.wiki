@@ -6,6 +6,6 @@ Gavania is an MMORPG server that has a focus on combat first, by making very wel
 
 WIP, will add more info later.
 
-The World's Map, as show in Bonoland lol
+The World's Map, as shown in Bonoland (as of version 0.4.3)
 
 https://drive.google.com/open?id=1j4CDdd1M-_dgzwuYekQ-4hUjv2N1LYHv
