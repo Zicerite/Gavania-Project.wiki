@@ -61,6 +61,7 @@ _**This page is not finished! Development of the server is not complete, so this
 **Speed:**
 * Swordsman: 
 * * Gale Blade (Default) (Tier 1, 8s) (Self)
+* * Plate Up (Rune 2) (Tier 1, 5s) (Self)
 * * Battle Preparations (Default) (Tier 2.02 + level*0.02, 5s) (Self + Allies)
 * * For Victory (Rune 1) (Tier 1, 8s) (Self + Allies)
 
@@ -82,9 +83,10 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Damage Buff:**
 * Swordsman: 
-* * For Victory (Default) (Flat, 5.2 + level*0.2 8s) (Self + Allies)
-* * Battle Preparations (Default) (Flat, 11 + level*1 5s) (Self + Allies)
+* * For Victory (Default) (Flat, 5.2 + level*0.2, 8s) (Self + Allies)
+* * Battle Preparations (Default) (Flat, 11 + level*1, 5s) (Self + Allies)
 * * Injured Boost (Passive, Below 30% HP) (Percent, 12%)
+* * * Injured Boost (Rune 1) (Passive, Below 30% HP) (Percent, 5%)
 
 * Mage: 
 * Archer: 
@@ -104,6 +106,11 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Defense Buff:**
 * Swordsman: 
+* * Plate Up (Default) (Percent, 15.5% + level*0.5 5s) (Self)
+* * * Plate Up (Rune 2) (Flat, level*0.25, 5s) (Self)
+* * Mega Guard (Default) (Percent, 15.25% + level*0.25 8s) (Self)
+* * * Mega Guard (Rune 2) (Flat, level*0.18, 8s) (Self)
+
 * Mage: 
 * Archer: 
 * Thief: 
