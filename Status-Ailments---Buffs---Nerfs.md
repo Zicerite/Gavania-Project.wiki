@@ -5,14 +5,25 @@ _**This page is not finished! Development of the server is not complete, so this
 ------
 
 **HP Regen:**
+* Swordsman: 
+* Mage: 
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* 
 
 **Mana Regen:**
+* Swordsman: Sword Beam
 
 **Speed:**
 
 **Damage Buff:**
 
 **Defense Buff:**
+
+**Mana Degen:**
+* Swordsman: Sword Beam
 
 **Haste:**
 
