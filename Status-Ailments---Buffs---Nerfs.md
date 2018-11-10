@@ -36,4 +36,7 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Hitstun:**
 
+-----
+
+Notes: 
 
