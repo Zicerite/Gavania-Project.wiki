@@ -94,8 +94,8 @@ _**This page is not finished! Development of the server is not complete, so this
 * Archdemon: 
 * Phoenix: 
 
-**Mana Degen:**
-* Swordsman: Sword Beam
+**Haste:**
+* Swordsman: 
 * Mage: 
 * Archer: 
 * Thief: 
@@ -112,8 +112,26 @@ _**This page is not finished! Development of the server is not complete, so this
 * Archdemon: 
 * Phoenix: 
 
-**Haste:**
+**Mana Degen:**
 * Swordsman: 
+* Mage: 
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Ignition:**
+* Swordsman: Sword Beam
 * Mage: 
 * Archer: 
 * Thief: 
