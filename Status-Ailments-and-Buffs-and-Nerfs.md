@@ -6,9 +6,9 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **HP Regen:**
 * Swordsman:
-* * Sword Beam (Rune 1) (Tier 2, 4s)
-* * For Victory (Rune 2) (Tier 1, 8s)
-* * Hilt Hit (Rune 2) (Tier 2, 3s)
+* * Sword Beam (Rune 1) (Tier 2, 4s) (Self)
+* * For Victory (Rune 2) (Tier 1, 8s) (Self + Allies)
+* * Hilt Hit (Rune 2) (Tier 2, 3s) (Self)
 
 * Mage: 
 * * (Rune 2)
@@ -31,8 +31,8 @@ _**This page is not finished! Development of the server is not complete, so this
 **Mana Regen:**
 * Swordsman:
 * * Sword Beam (Default) (Tier 2.02 + level*0.02, 5s)
-* * For Victory (Rune 2) (Tier 1, 8s)
-* * Hilt Hit (Rune 2) (Tier 2, 3s)
+* * For Victory (Rune 2) (Tier 1, 8s) (Self + Allies)
+* * Hilt Hit (Rune 2) (Tier 2, 3s) (Self)
 
 * Mage: 
 * Archer: 
@@ -52,6 +52,8 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Tech Regen:**
 * Swordsman: 
+* * For Victory (Rune 3) (1 per second, 8s) (Self + Allies)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -70,6 +72,10 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Speed:**
 * Swordsman: 
+* * Gale Blade (Default) (Tier 1, 8s) (Self)
+* * Battle Preparations (Default) (Tier 2.02 + level*0.02, 5s) (Self + Allies)
+* * For Victory (Rune 1) (Tier 1, 8s) (Self + Allies)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -88,6 +94,8 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Damage Buff:**
 * Swordsman: 
+* * For Victory (Default) (Flat 8s)
+
 * Mage: 
 * Archer: 
 * Thief: 
