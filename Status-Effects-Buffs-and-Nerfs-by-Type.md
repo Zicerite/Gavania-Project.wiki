@@ -9,6 +9,7 @@ _**This page is not finished! Development of the server is not complete, so this
 * * Sword Beam (Rune 1) (Tier 2, 4s) (Self)
 * * For Victory (Rune 2) (Tier 1, 8s) (Self + Allies)
 * * Hilt Hit (Rune 2) (Tier 2, 3s) (Self)
+* * Just a Scratch (Passive, Above 90% HP) (Tier 1)
 
 * Mage: 
 * * (Rune 2)
@@ -54,21 +55,8 @@ _**This page is not finished! Development of the server is not complete, so this
 * Swordsman: 
 * * For Victory (Rune 3) (1 per second, 8s) (Self + Allies)
 
-* Mage: 
-* Archer: 
-* Thief: 
-* Beast: 
 * Automation: 
-* Deity: 
-* Reaper: 
-* Gunman: 
 * Synergist: 
-* Bard:
-* Insect: 
-* Dragon-Knight: 
-* Archangel: 
-* Archdemon: 
-* Phoenix: 
 
 **Speed:**
 * Swordsman: 
@@ -94,7 +82,9 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Damage Buff:**
 * Swordsman: 
-* * For Victory (Default) (Flat 8s) (Self + Allies)
+* * For Victory (Default) (Flat, 5.2 + level*0.2 8s) (Self + Allies)
+* * Battle Preparations (Default) (Flat, 11 + level*1 5s) (Self + Allies)
+* * Injured Boost (Passive, Below 30% HP) (Percent, 12%)
 
 * Mage: 
 * Archer: 
