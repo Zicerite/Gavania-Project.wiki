@@ -1,4 +1,4 @@
-## Status Ailments, sorted by type, with a list of each class that can cause it. 
+## Status Ailments, Buffs, and Nerfs, sorted by type, with a list of each class that can cause it. 
 
 _**This page is not finished! Development of the server is not complete, so this page will be updated every patch if necessary!**_
 
