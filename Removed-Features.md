@@ -10,4 +10,4 @@ All Advancement Classes - Removed due to a bug at the time with them being impos
 
 **Gameplay Mechanics:**
 
-Click Combos - Removed due to a change in combat systems. Removed in 0.4.0 on March 12, 2017.
+Extended Click Combos - Removed due to a change in combat systems. Removed in 0.4.0 on March 12, 2017.
