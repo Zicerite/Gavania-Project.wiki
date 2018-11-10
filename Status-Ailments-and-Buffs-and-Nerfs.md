@@ -6,10 +6,13 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **HP Regen:**
 * Swordsman:
-* * Sword Beam (Rune 1)
-* * For Victory (Rune 2)
-* * Hilt Hit (Rune 2)
+* * Sword Beam (Rune 1) (Tier 2, 4s)
+* * For Victory (Rune 2) (Tier 1, 8s)
+* * Hilt Hit (Rune 2) (Tier 2, 3s)
+
 * Mage: 
+* * (Rune 2)
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -26,7 +29,11 @@ _**This page is not finished! Development of the server is not complete, so this
 * Phoenix: 
 
 **Mana Regen:**
-* Swordsman: Sword Beam
+* Swordsman:
+* * Sword Beam (Default) (Tier 2.02 + level*0.02, 5s)
+* * For Victory (Rune 2) (Tier 1, 8s)
+* * Hilt Hit (Rune 2) (Tier 2, 3s)
+
 * Mage: 
 * Archer: 
 * Thief: 
