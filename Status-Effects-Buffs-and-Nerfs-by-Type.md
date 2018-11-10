@@ -94,7 +94,7 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Damage Buff:**
 * Swordsman: 
-* * For Victory (Default) (Flat 8s)
+* * For Victory (Default) (Flat 8s) (Self + Allies)
 
 * Mage: 
 * Archer: 
@@ -383,6 +383,12 @@ _**This page is not finished! Development of the server is not complete, so this
 * Phoenix: 
 
 -----
+**Class Exclusive Status Effects**
+
+**Demonic Bleed:**
+* Shadow-Barbarian: 
+----
+
 
 Notes: 
 
