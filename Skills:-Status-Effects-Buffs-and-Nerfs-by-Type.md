@@ -113,14 +113,14 @@ Class_Level = Level of the class.
 * * Plate Up (Rune 2) (Flat, Class_Level*0.25, 5s) (Self)
 * * Mega Guard (Default) (Percent, 15.25% + level*0.25 8s) (Self)
 * * Mega Guard (Rune 2) (Flat, Class_level*0.18, 8s) (Self)
-* * For Victory (Default) (Percent, 20%, 8s) (Self + Allies)
-* * Battle Preparations (Default) (Flat, 11 + Skill_Level*1, 5s)
-* * Just a Scratch (Rune 3) (Passive, Above 90% HP) (Percent, 3.5%)
-* * Glancing Hit (Default) (Passive, Above 95% HP) (Percent, 50%)
-* * Glancing Hit (Rune 1) (Passive, Always) (Flat, 2.5%)
-* * Glancing Hit (Rune 2) (Passive, Always) (Percent, 2.5%)
-* * Glancing Hit (Rune 3) (Passive, Always) (Flat, 1.25) (Percent, 1.25%)
-* * Injured Boost (Rune 2) (Passive, Below 30% HP) (Percent, 5%)
+* * For Victory (Default) (Percent, 20%, 8s) (Self + Allies) (Self + Allies)
+* * Battle Preparations (Default) (Flat, 11 + Skill_Level*1, 5s) (Self + Allies)
+* * Just a Scratch (Rune 3) (Passive, Above 90% HP) (Percent, 3.5%) (Self)
+* * Glancing Hit (Default) (Passive, Above 95% HP) (Percent, 50%) (Self)
+* * Glancing Hit (Rune 1) (Passive, Always) (Flat, 2.5%) (Self)
+* * Glancing Hit (Rune 2) (Passive, Always) (Percent, 2.5%) (Self)
+* * Glancing Hit (Rune 3) (Passive, Always) (Flat, 1.25) (Percent, 1.25%) (Self)
+* * Injured Boost (Rune 2) (Passive, Below 30% HP) (Percent, 5%) (Self)
 
 * Mage: 
 * Archer: 
@@ -138,8 +138,7 @@ Class_Level = Level of the class.
 * Archdemon: 
 * Phoenix: 
 
-**Haste:**
-* Swordsman: 
+**Haste:** 
 * Mage: 
 * Archer: 
 * Thief: 
@@ -156,8 +155,12 @@ Class_Level = Level of the class.
 * Archdemon: 
 * Phoenix: 
 
-**Invincibility:**
+**Invincibility:** **-Note 1-**
 * Swordsman: 
+* * Plate Up (Rune 1) (1.5s) (Self)
+* * Mega Guard (Rune 1) (1s) (Self + Allies)
+* * Back Slash (Rune 2) (1s) (Self)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -175,7 +178,9 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Mana Degen:**
-* Swordsman: 
+* Swordsman:
+* * Sword Beam (Default) (Tier 3.02 + Skill_Level*0.02, 5s)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -193,7 +198,10 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Ignition:**
-* Swordsman: Sword Beam
+* Swordsman:
+* * Burning Blade (Default) (3s)
+* * Sword Spin (Rune 1) 
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -398,5 +406,7 @@ Class_Level = Level of the class.
 ----
 
 
-Notes: 
+Notes:
+
+Note 1: As a status bonus, not during a skill. Ie) Rush down type skills.
 
