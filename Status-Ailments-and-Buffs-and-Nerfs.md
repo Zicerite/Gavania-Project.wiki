@@ -5,7 +5,10 @@ _**This page is not finished! Development of the server is not complete, so this
 ------
 
 **HP Regen:**
-* Swordsman: 
+* Swordsman:
+* * Sword Beam (Rune 1)
+* * For Victory (Rune 2)
+* * Hilt Hit (Rune 2)
 * Mage: 
 * Archer: 
 * Thief: 
@@ -24,6 +27,24 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Mana Regen:**
 * Swordsman: Sword Beam
+* Mage: 
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Tech Regen:**
+* Swordsman: 
 * Mage: 
 * Archer: 
 * Thief: 
@@ -95,6 +116,24 @@ _**This page is not finished! Development of the server is not complete, so this
 * Phoenix: 
 
 **Haste:**
+* Swordsman: 
+* Mage: 
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Invincibility:**
 * Swordsman: 
 * Mage: 
 * Archer: 
