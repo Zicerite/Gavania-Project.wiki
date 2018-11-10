@@ -200,7 +200,8 @@ Class_Level = Level of the class.
 **Ignition:**
 * Swordsman:
 * * Burning Blade (Default) (3s)
-* * Sword Spin (Rune 1) 
+* * Sword Spin (Rune 1) (3s)
+* * Gale Blade (Rune 2) (3s)
 
 * Mage: 
 * Archer: 
@@ -219,7 +220,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Poison:**
-* Swordsman: 
 * Mage: 
 * Archer: 
 * Thief: 
@@ -237,7 +237,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Wither:**
-* Swordsman: 
 * Mage: 
 * Archer: 
 * Thief: 
@@ -256,6 +255,8 @@ Class_Level = Level of the class.
 
 **Slowness:**
 * Swordsman: 
+* * Sword Spin (Rune 3) (Tier 3, 3s)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -273,22 +274,34 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Fatigue:**
-* Swordsman: 
-* Mage: 
 * Archer: 
+* * Vampire Shot (Default) (3s)
+
 * Thief: 
+* * Multi-Strike (Default) (3s)
+
 * Beast: 
-* Automation: 
+* * Feral Rush (Default) (2s)
+
 * Deity: 
+* * Null Nullify (Default) (3.03s + Skill_Level*0.03s)
+
 * Reaper: 
+* * Death Field (Default) (2s)
+
 * Gunman: 
+* * Triple Kick (Default) (2s)
+* * Wrist Uppercut (Default) (3s)
+
 * Synergist: 
-* Bard:
-* Insect: 
+* * Envelop (Default) (6s)
+
 * Dragon-Knight: 
-* Archangel: 
+* * Drain Dive (Default) (4s)
+
 * Archdemon: 
-* Phoenix: 
+* * Rosary Bolt (Default) (3s)
+
 
 **Stun:**
 * Swordsman: 
