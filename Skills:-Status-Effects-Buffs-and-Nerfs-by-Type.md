@@ -2,6 +2,9 @@
 
 _**This page is not finished! Development of the server is not complete, so this page will be updated every patch if necessary!**_
 
+Skill_Level = Level of the skill.
+Class_Level = Level of the class.
+
 ------
 
 **HP Regen:**
@@ -62,7 +65,7 @@ _**This page is not finished! Development of the server is not complete, so this
 * Swordsman: 
 * * Gale Blade (Default) (Tier 1, 8s) (Self)
 * * Plate Up (Rune 2) (Tier 1, 5s) (Self)
-* * Battle Preparations (Default) (Tier 2.02 + level*0.02, 5s) (Self + Allies)
+* * Battle Preparations (Default) (Tier 2.02 + Skill_Level*0.02, 5s) (Self + Allies)
 * * For Victory (Rune 1) (Tier 1, 8s) (Self + Allies)
 
 * Mage: 
@@ -83,10 +86,10 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Damage Buff:**
 * Swordsman: 
-* * For Victory (Default) (Flat, 5.2 + level*0.2, 8s) (Self + Allies)
+* * For Victory (Default) (Flat, 5.2 + Skill_Level*0.2, 8s) (Self + Allies)
 * * Battle Preparations (Default) (Flat, 11 + level*1, 5s) (Self + Allies)
 * * Injured Boost (Passive, Below 30% HP) (Percent, 12%)
-* * * Injured Boost (Rune 1) (Passive, Below 30% HP) (Percent, 5%)
+* * Injured Boost (Rune 1) (Passive, Below 30% HP) (Percent, 5%)
 
 * Mage: 
 * Archer: 
@@ -106,10 +109,18 @@ _**This page is not finished! Development of the server is not complete, so this
 
 **Defense Buff:**
 * Swordsman: 
-* * Plate Up (Default) (Percent, 15.5% + level*0.5 5s) (Self)
-* * * Plate Up (Rune 2) (Flat, level*0.25, 5s) (Self)
+* * Plate Up (Default) (Percent, 15.5% + Skill_Level*0.5 5s) (Self)
+* * Plate Up (Rune 2) (Flat, Class_Level*0.25, 5s) (Self)
 * * Mega Guard (Default) (Percent, 15.25% + level*0.25 8s) (Self)
-* * * Mega Guard (Rune 2) (Flat, level*0.18, 8s) (Self)
+* * Mega Guard (Rune 2) (Flat, Class_level*0.18, 8s) (Self)
+* * For Victory (Default) (Percent, 20%, 8s) (Self + Allies)
+* * Battle Preparations (Default) (Flat, 11 + Skill_Level*1, 5s)
+* * Just a Scratch (Rune 3) (Passive, Above 90% HP) (Percent, 3.5%)
+* * Glancing Hit (Default) (Passive, Above 95% HP) (Percent, 50%)
+* * Glancing Hit (Rune 1) (Passive, Always) (Flat, 2.5%)
+* * Glancing Hit (Rune 2) (Passive, Always) (Percent, 2.5%)
+* * Glancing Hit (Rune 3) (Passive, Always) (Flat, 1.25) (Percent, 1.25%)
+* * Injured Boost (Rune 2) (Passive, Below 30% HP) (Percent, 5%)
 
 * Mage: 
 * Archer: 
