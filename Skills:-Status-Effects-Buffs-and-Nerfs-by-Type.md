@@ -44,8 +44,7 @@ Class_Level = Level of the class.
 * * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
 * * Graceful Water (Rune 2) (Passive, When in Water) (Tier 1) (Self)
 * * Mana Droplet (Default) (Passive) (Tier 1, 3s) (Self + Allies)
-
-* Archer: 
+ 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -80,6 +79,9 @@ Class_Level = Level of the class.
 * * Roaring Thunder (Default) (Tier 2, 5.05s + Skill_Level*0.05)
 
 * Archer: 
+* * Retreat (Default) (Tier 1.02 + Skill_Level*0.02, 15s) (Self + Allies)
+* * Wildside (Default) (Tier 2, 10s) (Self + Allies)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -108,6 +110,8 @@ Class_Level = Level of the class.
 * * Eternal Fire (Rune 2) (Passive, Below 20% HP) (Percent, 12%)
 
 * Archer: 
+* * Wildside (Default) (Flat, 5.5 + Skill_Level*0.5, 10s)
+
 * Thief: 
 * Beast: 
 * Automation: 
