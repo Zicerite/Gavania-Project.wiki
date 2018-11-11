@@ -497,5 +497,5 @@ Class_Level = Level of the class.
 
 Notes:
 
-Note 1: As a status bonus, not during a skill. Ie) Rush down type skills.
+Note 1: As a status bonus, not during a skill. Ie) Rush down type skills. If the buff is from the Xync Rune, it will be ignored, because That will be removed anyway.
 
