@@ -208,6 +208,7 @@ Class_Level = Level of the class.
 * * Melting Ignition (Rune 2) (1.5s) (Self + Allies)
 * * Aquatic Grace (Rune 2) (1.5s) (Self + Allies)
 * * Roaring Thunder (Rune 2) (1.5s) (Self + Allies)
+* * Supercharged (Rune 2) (Passive, Take Thunder Damage) (1.2s) (Self)
 
 * Archer: 
 * Thief: 
@@ -228,7 +229,6 @@ Class_Level = Level of the class.
 * Swordsman:
 * * Sword Beam (Default) (Tier 3.02 + Skill_Level*0.02, 5s)
 
-* Mage: 
 * Archer: 
 * Thief: 
 * Beast: 
@@ -251,6 +251,17 @@ Class_Level = Level of the class.
 * * Gale Blade (Rune 2) (3s)
 
 * Mage: 
+* * Fireball (Default) (2s)
+* * Meteor (Default) (3s)
+* * Meteor (Rune 1) (1.5s)
+* * Melting Ignition (Default) (4s)
+* * Frost (Rune 3) (3s)
+* * Gust (Rune 3) (3s)
+* * Ice Beam (Rune 3) (3s)
+* * Aerospeed (Rune 3) (3s)
+* * Quake (Rune 1) (3s)
+* * Thunder Mine (Rune 3) (3s)
+
 * Archer: 
 * Thief: 
 * Beast: 
