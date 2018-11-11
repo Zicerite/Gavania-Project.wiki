@@ -430,6 +430,8 @@ Class_Level = Level of the class.
 * * Down Slash (Rune 3) (Percent, 20%, 5s)
 
 * Mage: 
+* * Ice Comet (Rune 1) (Percent, 25%, 3s)
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -450,6 +452,10 @@ Class_Level = Level of the class.
 * * Burning Blade (Default) (3 + Skill_Level*0.4, 5s)
 
 * Mage: 
+* * Fireball (Rune 1) (Percent, 20%, 3s)
+* * Quake (Rune 3) (Percent, 15%, 3s)
+* * Thunder Mine (Rune 1) (Percent, 15%, 3s)
+
 * Archer: 
 * Thief: 
 * Beast: 
