@@ -13,12 +13,12 @@ Class_Level = Level of the class.
 * * Sword Beam (Rune 1) (Tier 2, 4s) (Self)
 * * For Victory (Rune 2) (Tier 1, 8s) (Self + Allies)
 * * Hilt Hit (Rune 2) (Tier 2, 3s) (Self)
-* * Just a Scratch (Passive, Above 90% HP) (Tier 1)
+* * Just a Scratch (Default) (Passive, Above 90% HP) (Tier 1) (Self)
 
 * Mage: 
 * * Cure (Default) (Tier 1, 8s) (Self + Allies)
 * * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
-* * Mana Droplet (Rune 2
+* * Mana Droplet (Rune 2) (Passive, Taking/Dealing Water Damage) (Tier 1, 3s) (Self + Allies)
 
 * Archer: 
 * Thief: 
@@ -43,7 +43,8 @@ Class_Level = Level of the class.
 
 * Mage: 
 * * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
-* * Graceful Waters (Rune 2) (Passive, When in Water) (Tier 1)
+* * Graceful Water (Rune 2) (Passive, When in Water) (Tier 1) (Self)
+* * Mana Droplet (Default) (Passive) (Tier 1, 3s) (Self + Allies)
 
 * Archer: 
 * Thief: 
@@ -107,7 +108,6 @@ Class_Level = Level of the class.
 * * Eternal Fire (Rune 1) (Passive, Always) (Percent, 5%)
 * * Eternal Fire (Rune 2) (Passive, Below 20% HP) (Percent, 12%)
 
-
 * Archer: 
 * Thief: 
 * Beast: 
@@ -142,6 +142,7 @@ Class_Level = Level of the class.
 * * Terra Shield (Rune 1) (Percent, 20%, 8s) (Self + Allies)
 * * Frost Shield (Default) (Flat, 5.25 + Skill_level*0.25, 7s) (Self)
 * * Frost Shield (Rune 1) (Percent, 20%, 7s) (Self)
+* * Cure (Rune 3) (Percent, 15%, 3s) (Self + Allies)
 * * Aquatic Grace (Rune 3) (Percent, 20%, 6s) (Self + Allies)
 * * Roaring Thunder (Rune 3) (Percent, 10%, 6s) (Self + Allies)
 
@@ -162,8 +163,8 @@ Class_Level = Level of the class.
 
 **Healing Buff:**
 * Mage: 
-* *
-
+* * Graceful Water (Rune 1) (Passive, Always) (Percent, 5%)
+* * Mana Droplet (Rune 3) (Passive, Always) (Percent, 5%)
 
 * Archer: 
 * Thief: 
@@ -181,7 +182,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Haste:** 
-* Mage: 
 * Archer: 
 * Thief: 
 * Beast: 
@@ -204,6 +204,11 @@ Class_Level = Level of the class.
 * * Back Slash (Rune 2) (1s) (Self)
 
 * Mage: 
+* * Barrier (Default) (1s) (Self)
+* * Melting Ignition (Rune 2) (1.5s) (Self + Allies)
+* * Aquatic Grace (Rune 2) (1.5s) (Self + Allies)
+* * Roaring Thunder (Rune 2) (1.5s) (Self + Allies)
+
 * Archer: 
 * Thief: 
 * Beast: 
