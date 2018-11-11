@@ -16,7 +16,9 @@ Class_Level = Level of the class.
 * * Just a Scratch (Passive, Above 90% HP) (Tier 1)
 
 * Mage: 
-* * (Rune 2)
+* * Cure (Default) (Tier 1, 8s) (Self + Allies)
+* * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
+* * Mana Droplet (Rune 2
 
 * Archer: 
 * Thief: 
@@ -40,6 +42,9 @@ Class_Level = Level of the class.
 * * Hilt Hit (Rune 2) (Tier 2, 3s) (Self)
 
 * Mage: 
+* * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
+* * Graceful Waters (Rune 2) (Passive, When in Water) (Tier 1)
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -70,6 +75,10 @@ Class_Level = Level of the class.
 * * For Victory (Rune 1) (Tier 1, 8s) (Self + Allies)
 
 * Mage: 
+* * Gust (Default) (Tier 1.02 + Skill_Level*0.02, 10s) (Self)
+* * Aerospeed (Default) (Tier 1, 8s) (Self + Allies)
+* * Roaring Thunder (Default) (Tier 2, 5.05s + Skill_Level*0.05)
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -93,6 +102,12 @@ Class_Level = Level of the class.
 * * Injured Boost (Rune 1) (Passive, Below 30% HP) (Percent, 5%)
 
 * Mage: 
+* * Melting Ignition (Rune 3) (Percent, 20%, 6s) (Self + Allies)
+* * Roaring Thunder (Rune 3) (Percent, 10%, 6s) (Self + Allies)
+* * Eternal Fire (Rune 1) (Passive, Always) (Percent, 5%)
+* * Eternal Fire (Rune 2) (Passive, Below 20% HP) (Percent, 12%)
+
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -124,6 +139,32 @@ Class_Level = Level of the class.
 * * Injured Boost (Rune 2) (Passive, Below 30% HP) (Percent, 5%) (Self)
 
 * Mage: 
+* * Terra Shield (Rune 1) (Percent, 20%, 8s) (Self + Allies)
+* * Frost Shield (Default) (Flat, 5.25 + Skill_level*0.25, 7s) (Self)
+* * Frost Shield (Rune 1) (Percent, 20%, 7s) (Self)
+* * Aquatic Grace (Rune 3) (Percent, 20%, 6s) (Self + Allies)
+* * Roaring Thunder (Rune 3) (Percent, 10%, 6s) (Self + Allies)
+
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Healing Buff:**
+* Mage: 
+* *
+
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -384,6 +425,22 @@ Class_Level = Level of the class.
 * * Burning Blade (Default) (3 + Skill_Level*0.4, 5s)
 
 * Mage: 
+* Archer: 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Healing debuff:**
 * Archer: 
 * Thief: 
 * Beast: 
