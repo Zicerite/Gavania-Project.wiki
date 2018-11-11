@@ -252,6 +252,7 @@ Class_Level = Level of the class.
 * * Gale Blade (Rune 2) (3s)
 
 * Mage: 
+* * Right Click (Rune 1) (2s)
 * * Fireball (Default) (2s)
 * * Meteor (Default) (3s)
 * * Meteor (Rune 1) (1.5s)
@@ -315,6 +316,7 @@ Class_Level = Level of the class.
 * * Sword Spin (Rune 3) (Tier 3, 3s)
 
 * Mage: 
+* * Right Click (Rune 2) (Tier 2, 3s)
 * * Frost (Default) (Tier 2, 2.1s + Skill_Level*0.1)
 * * Ice Beam (Default) (Tier 3, 4s)
 * * Ice Comet (Default) (Tier 3, 3s)
@@ -374,6 +376,12 @@ Class_Level = Level of the class.
 * * Hilt Hit (Default) (1s, but 2s if target has Invincibility or Absorb)
 
 * Mage: 
+* * Right Click (Rune 3) (3s)
+* * Thunderbolt (Default) (2s)
+* * Ice Beam (Rune 2) (1s)
+* * Aerospeed (Rune 2) (1s)
+* * Quake (Default) (2s) 
+
 * Archer: 
 * Thief: 
 * Beast: 
@@ -393,19 +401,13 @@ Class_Level = Level of the class.
 * Swordsman: 
 * * Blood Slash (Default) (4s)
 
-* Mage: 
 * Archer: 
 * Thief: 
-* Beast: 
-* Automation: 
+* Beast:  
 * Deity: 
 * Reaper: 
-* Gunman: 
 * Synergist: 
-* Bard:
-* Insect: 
 * Dragon-Knight: 
-* Archangel: 
 * Archdemon: 
 * Phoenix: 
 
