@@ -409,6 +409,8 @@ Class_Level = Level of the class.
 * * Quake (Default) (2s) 
 
 * Archer: 
+* * Thunder Shot (Default) (2s)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -428,6 +430,8 @@ Class_Level = Level of the class.
 * * Blood Slash (Default) (4s)
 
 * Archer: 
+* * Poison Shot (Default) (4s)
+
 * Thief: 
 * Beast:  
 * Deity: 
@@ -459,6 +463,8 @@ Class_Level = Level of the class.
 * * Ice Comet (Rune 1) (Percent, 25%, 3s)
 
 * Archer: 
+* * Poison Shot (Default) (Percent, 30%, 4s)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -482,7 +488,9 @@ Class_Level = Level of the class.
 * * Quake (Rune 3) (Percent, 15%, 3s)
 * * Thunder Mine (Rune 1) (Percent, 15%, 3s)
 
-* Archer: 
+* Archer:
+* * Poison Shot (Default) (Percent, 15%, 4s)
+ 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -498,7 +506,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Healing debuff:**
-* Archer: 
 * Thief: 
 * Beast: 
 * Automation: 
