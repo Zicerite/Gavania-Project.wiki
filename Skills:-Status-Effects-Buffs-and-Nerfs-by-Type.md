@@ -151,6 +151,9 @@ Class_Level = Level of the class.
 * * Roaring Thunder (Rune 3) (Percent, 10%, 6s) (Self + Allies)
 
 * Archer: 
+* * Wild Camo (Default) (Percent, 20%, 6s)
+* * Wildside (Default) (Flat, 5.5 + Skill_Level*0.5, 10s)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -169,8 +172,7 @@ Class_Level = Level of the class.
 * Mage: 
 * * Graceful Water (Rune 1) (Passive, Always) (Percent, 5%)
 * * Mana Droplet (Rune 3) (Passive, Always) (Percent, 5%)
-
-* Archer: 
+ 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -186,7 +188,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Haste:** 
-* Archer: 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -214,7 +215,25 @@ Class_Level = Level of the class.
 * * Roaring Thunder (Rune 2) (1.5s) (Self + Allies)
 * * Supercharged (Rune 2) (Passive, Take Thunder Damage) (1.2s) (Self)
 
+* Thief: 
+* Beast: 
+* Automation: 
+* Deity: 
+* Reaper: 
+* Gunman: 
+* Synergist: 
+* Bard:
+* Insect: 
+* Dragon-Knight: 
+* Archangel: 
+* Archdemon: 
+* Phoenix: 
+
+**Invisibility:**
+
 * Archer: 
+* * Wild Camo (Default) (Tier 3, 6s) (Self + Allies)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -233,7 +252,6 @@ Class_Level = Level of the class.
 * Swordsman:
 * * Sword Beam (Default) (Tier 3.02 + Skill_Level*0.02, 5s)
 
-* Archer: 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -268,6 +286,8 @@ Class_Level = Level of the class.
 * * Thunder Mine (Rune 3) (3s)
 
 * Archer: 
+* * Bomb Arrow (Default) (3s)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -284,6 +304,8 @@ Class_Level = Level of the class.
 
 **Poison:**
 * Archer: 
+* * Poison Shot (Default) (Tier 2, 4s)
+
 * Thief: 
 * Beast: 
 * Automation: 
@@ -298,8 +320,7 @@ Class_Level = Level of the class.
 * Archdemon: 
 * Phoenix: 
 
-**Wither:**
-* Archer: 
+**Wither:** 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -329,6 +350,8 @@ Class_Level = Level of the class.
 * * Aerospeed (Rune 1) (Tier 3, 3s)
 
 * Archer: 
+* * Frost Shot (Default) (Tier 1.05 + Skill_Level*0.05, 3.05s + Skill_Level*0.05)
+
 * Thief: 
 * Beast: 
 * Automation: 
