@@ -139,6 +139,7 @@ Class_Level = Level of the class.
 * * Injured Boost (Rune 2) (Passive, Below 30% HP) (Percent, 5%) (Self)
 
 * Mage: 
+* * Ice Comet (Rune 3) (Percent, 20%, 5s)
 * * Terra Shield (Rune 1) (Percent, 20%, 8s) (Self + Allies)
 * * Frost Shield (Default) (Flat, 5.25 + Skill_level*0.25, 7s) (Self)
 * * Frost Shield (Rune 1) (Percent, 20%, 7s) (Self)
@@ -278,7 +279,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Poison:**
-* Mage: 
 * Archer: 
 * Thief: 
 * Beast: 
@@ -295,7 +295,6 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Wither:**
-* Mage: 
 * Archer: 
 * Thief: 
 * Beast: 
@@ -316,6 +315,14 @@ Class_Level = Level of the class.
 * * Sword Spin (Rune 3) (Tier 3, 3s)
 
 * Mage: 
+* * Frost (Default) (Tier 2, 2.1s + Skill_Level*0.1)
+* * Ice Beam (Default) (Tier 3, 4s)
+* * Ice Comet (Default) (Tier 3, 3s)
+* * Frost Shield (Default) (Tier 3, 3s)
+* * Fireball (Rune 3) (Tier 3, 3s)
+* * Gust (Rune 2) (Tier 3, 3s)
+* * Aerospeed (Rune 1) (Tier 3, 3s)
+
 * Archer: 
 * Thief: 
 * Beast: 
