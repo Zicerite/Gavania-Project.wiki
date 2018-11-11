@@ -346,12 +346,22 @@ Class_Level = Level of the class.
 
 **Absorb:**
 * Deity: 
+* * Upcoming Skill (Default) (1.5s)
+
 * Reaper: 
+* * Upcoming Skill (Default) (3s)
+
 * Synergist: 
+* * Upcoming Skill (Default) (2s)
+
 * Archdemon: 
+* * Upcoming Skill (Default) (2.5s)
+
 
 **Damage debuff:**
 * Swordsman: 
+* * Down Slash (Rune 3) (Percent, 20%, 5s)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -370,24 +380,8 @@ Class_Level = Level of the class.
 
 **Defense debuff:**
 * Swordsman: 
-* Mage: 
-* Archer: 
-* Thief: 
-* Beast: 
-* Automation: 
-* Deity: 
-* Reaper: 
-* Gunman: 
-* Synergist: 
-* Bard:
-* Insect: 
-* Dragon-Knight: 
-* Archangel: 
-* Archdemon: 
-* Phoenix: 
+* * Burning Blade (Default) (3 + Skill_Level*0.4, 5s)
 
-**Hitstun:**
-* Swordsman: 
 * Mage: 
 * Archer: 
 * Thief: 
