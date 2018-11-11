@@ -20,7 +20,6 @@ Class_Level = Level of the class.
 * * Aquatic Grace (Default) (Tier 3, 5.05s + Skill_Level*0.05) (Self + Allies)
 * * Mana Droplet (Rune 2) (Passive, Taking/Dealing Water Damage) (Tier 1, 3s) (Self + Allies)
 
-* Archer: 
 * Thief: 
 * Beast: 
 * Automation: 
@@ -497,5 +496,5 @@ Class_Level = Level of the class.
 
 Notes:
 
-Note 1: As a status bonus, not during a skill. Ie) Rush down type skills. If the buff is from the Xync Rune, it will be ignored, because That will be removed anyway.
+Note 1: As a status bonus, not during a skill. Ie) Rush down type skills. If the buff is from the old runes (Alby, Xync, Yryn, Nrik, Araw), it will be ignored, because That will be removed anyway.
 
