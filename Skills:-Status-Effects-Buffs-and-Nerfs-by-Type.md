@@ -305,6 +305,9 @@ Class_Level = Level of the class.
 
 **Stun:**
 * Swordsman: 
+* * Back Slash (Rune 1) (2s)
+* * Hilt Hit (Default) (1s, but 2s if target has Invincibility or Absorb)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -323,6 +326,8 @@ Class_Level = Level of the class.
 
 **Curse:**
 * Swordsman: 
+* * Blood Slash (Default) (4s)
+
 * Mage: 
 * Archer: 
 * Thief: 
@@ -340,22 +345,10 @@ Class_Level = Level of the class.
 * Phoenix: 
 
 **Absorb:**
-* Swordsman: 
-* Mage: 
-* Archer: 
-* Thief: 
-* Beast: 
-* Automation: 
 * Deity: 
 * Reaper: 
-* Gunman: 
 * Synergist: 
-* Bard:
-* Insect: 
-* Dragon-Knight: 
-* Archangel: 
 * Archdemon: 
-* Phoenix: 
 
 **Damage debuff:**
 * Swordsman: 
