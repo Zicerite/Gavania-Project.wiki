@@ -1,4 +1,4 @@
-## The Following below are results from each Singles tournament held in Gavania.
+## The Following below are results from each Singles tournament held in Gavania. The Class names each player used is also displayed with them.
 
 -----------------------------------------
 # July 28 2018 1v1 best of 1, 3 stock tournament:
