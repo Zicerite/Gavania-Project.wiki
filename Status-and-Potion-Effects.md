@@ -32,7 +32,7 @@ Formula: Mana Healed = (0.1%Max*(Internal_Tier+1) + 1.5(Internal_Tier+1.5)) **Ev
 
 
 # Haste:
-Formula: Cooldown = (0.4*(Internal_Tier+0.4)) **Every 1 second.**
+Formula: Cooldown = (0.4*(Internal_Tier+0.4)) Seconds, **Every 1 second.**
 
 * Haste 1: 0.4 second reduction
 * Haste 2: 0.8 second reduction
