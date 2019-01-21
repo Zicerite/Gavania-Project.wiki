@@ -36,5 +36,7 @@ Formula: Cooldown = (0.4*(Internal_Tier+0.4)) Every 1 second.
 
 * Haste 1: 0.4 second reduction
 * Haste 1: 0.4 second reduction
+* Haste 1: 0.4 second reduction
+* Haste 1: 0.4 second reduction
 
 
