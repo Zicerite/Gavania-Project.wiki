@@ -66,9 +66,9 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 
 -Counter-Picking:
   When a stage is chosen, the player who lost the
-  previous match has the option to "counter-pick" one of
-  the counter-pick stages. The player can choose any legal
-  or counter pick stage.
+  previous match, now has the option to "counter-pick" one of
+  the counter-pick stages. However, the player can choose any legal
+  stage as well, if they so choose.
   Only applicable for the 2nd and 3rd round of a set.
   
 -Switching Classes:
@@ -79,27 +79,28 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 #####################################################################################
 
 --Legal Stages:
-	-Majir Arena
-	-Totopa
-	-NeoNeon
-	-Block Light
+* -Majir Arena
+* -Totopa
+* -NeoNeon
+* -Blocklight
+
 
 --Counterpick Stages:
-	-Sky Islands
-	-Gefiant Prison
-	-Aftermath
-	-Apotot
+* -Sky Islands
+* -Gefiant Prison
+* -Aftermath
+* -Apotot
 
 --Banned Stages:
-	-Battle For Earth
-		-Reasons:
-			-Too big for 1v1's
-			-Too campy.
-			-Too much void.
-	-Bedroom
-		-Reasons:
-			-Too big for 1v1's
-			-Too campy.
+* -Battle For Earth
+* * -Reasons:
+* * * -Too big for 1v1's
+* * * -Too campy.
+* * * -Too much void.
+* -Bedroom
+* * -Reasons:
+* * * -Too big for 1v1's
+* * * -Too campy.
 
 #####################################################################################
 
