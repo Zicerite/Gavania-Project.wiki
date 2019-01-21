@@ -1,6 +1,6 @@
 **WIP Page.**
 
-Note: Internal tier is based on the internal numbering thing java uses, so technically speaking, HP Regen 1 is internally HP Regen 0.
+**Important Note:** Internal tier is based on the internal numbering thing java uses, so technically speaking, HP Regen 1 is internally HP Regen 0.
 
 # HP Regen:
 Formula: HP Healed = (0.25%Max*(Internal_Tier+1) + 2(Internal_Tier+2)) **Every 0.4 seconds.**
