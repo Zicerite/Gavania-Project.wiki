@@ -14,8 +14,8 @@ Examples: HP Regen 2 heals 0.5% Max HP, plus a flat of 4 HP.
 * HP Regen 6: 1.2% + 9.0
 * HP Regen 7: 1.4% + 10.5
 * HP Regen 8: 1.6% + 12.0
-* HP Regen 8: 1.8% + 13.5
-* HP Regen 8: 2.0% + 15.0
+* HP Regen 9: 1.8% + 13.5
+* HP Regen 10+: 2.0% + 15.0
 
 
 # Mana Regen:
