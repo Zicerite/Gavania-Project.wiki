@@ -3,7 +3,7 @@
 **Important Note:** Internal tier is based on the internal numbering thing java uses, so technically speaking, HP Regen 1 is internally HP Regen 0.
 
 # HP Regen:
-Formula: HP Healed = (0.25%Max*(Internal_Tier+1) + 2(Internal_Tier+2)) **Every 0.4 seconds.**
+Formula: HP Healed = (0.2%Max*(Internal_Tier+1) + 1.5(Internal_Tier+1.5)) **Every 0.4 seconds.**
 Examples: HP Regen 2 heals 0.5% Max HP, plus a flat of 4 HP.
 
 * HP Regen 1: 0.2% + 1.5
@@ -11,11 +11,11 @@ Examples: HP Regen 2 heals 0.5% Max HP, plus a flat of 4 HP.
 * HP Regen 3: 0.6% + 4.5
 * HP Regen 4: 0.8% + 6.0
 * HP Regen 5: 1.0% + 7.5
-* HP Regen 6: 1.2% + 9
+* HP Regen 6: 1.2% + 9.0
 * HP Regen 7: 1.4% + 10.5
-* HP Regen 8: 1.6% + 12
+* HP Regen 8: 1.6% + 12.0
 * HP Regen 8: 1.8% + 13.5
-* HP Regen 8: 2.0% + 15
+* HP Regen 8: 2.0% + 15.0
 
 
 # Mana Regen:
