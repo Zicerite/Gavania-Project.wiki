@@ -2,9 +2,9 @@
 
 #####################################################################################
 Originally Written: July 16th, 2018
-Last Updated: January 21st, 2018
+Last Updated: January 28th, 2018
 
-Rules Revisions: 6
+Rules Revisions: 7
 
 Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generator 
 #####################################################################################
@@ -22,11 +22,18 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 -=Singles Tournament Rules:=-
 
 -Sets vs Match:
+
   A "Match (or Game)" ends once a player loses their 3 stocks in the current set. 
   A "Match (or Game)" also ends if one player has more stocks than their opponent, giving the player with the higher stock count the game winning point.
   A "Set" ends once a player wins 2/3 of the matches.
 
+-Illegal Class Selection:
+
+Classes that aren't considered complete enough, such as those without official weapon models, are banned.
+   This includes Citizen, Shadow-Barbarian, and "SpetumArts"
+
 -Sudden Death:
+
   Happens when both players are still alive with the same number of stocks left, when the timer runs out.
   It does NOT happen if one player has one stocks than the other. That would be a time over, and give the player with the higher stock count the winning game point.
   Both players are fully healed, and are asked to warp back into the map at the same time, and stay at the spawn points, until the judge says to start the match.
@@ -34,16 +41,23 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
   If the sudden death ends up being a tie, which is called via the judge (Minimum 3 minutes, maximum 8 minutes), each player is rewarded 1 point, making the next match the set winning game, if both players have 1 point. Otherwise if a player got their 2nd point this way, then that player is the winner.
   
 
--Items: Outside Items, ie; Potions, throwable items, and scrolls purchased from shops... are banned.
+-Items:
 
--Forfeit: If a player manually warps out of the arena
+Outside Items, ie; Potions, throwable items, and scrolls purchased from shops... are banned.
+
+-Forfeit: 
+
+If a player manually warps out of the arena
   at any time, they are forfeited from the set entirely.
 
--Spawn Camping: There is a 8 second "shot clock" rule. If
+-Spawn Camping: 
+
+There is a 8 second "shot clock" rule. If
   the player waits in spawn longer than that, they are kicked
   out, and the match will be forfeited. 
 
 -Spectators:
+
   If the spectators somehow interfere with
    the set, they get a temp ban of 2 days.
   A spectator dying from an attack will be considered interfearence,
@@ -55,6 +69,7 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
    We can prove this if the same mistake happens repeatedly (2-3+ times).
 
 -The Judge(s): Current Judge(s): Rijam.
+
   The main person(s) who enforces the rules.
   The Judge(s) also gets to pick a legal stage at random.
   The Judge(s) can only pick from the legal stages, and
@@ -65,6 +80,7 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
   referee to any of the players competing.
 
 -Counter-Picking:
+
   When a stage is chosen, the player who lost the
   previous match, now has the option to "counter-pick" one of
   the counter-pick stages. However, the player can choose any legal
@@ -72,6 +88,7 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
   Only applicable for the 2nd and 3rd round of a set.
   
 -Switching Classes:
+
   Switching classes is ONLY allowed IN-BETWEEN matches.
   Changing classes during a match will cause a force forfeit. 
   If the player refuses to leave the map after switching classes, a temp ban of 3 days will happen.
