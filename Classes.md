@@ -11,9 +11,10 @@ The Classes are as follows:
 * [Reaper](https://github.com/Zicerite/Gavania-Project/wiki/Class-Reaper) 
 * [Gunman](https://github.com/Zicerite/Gavania-Project/wiki/Class-Gunman) 
 * [Synergist](https://github.com/Zicerite/Gavania-Project/wiki/Class-Synergist) 
-* [Bard](https://github.com/Zicerite/Gavania-Project/wiki/Class-Bard) (Upcoming) 
+* [Bard](https://github.com/Zicerite/Gavania-Project/wiki/Class-Bard) 
 * [Dargon-Knight](https://github.com/Zicerite/Gavania-Project/wiki/Class-Dragon-Knight) 
-* [Insect](https://github.com/Zicerite/Gavania-Project/wiki/Class-Insect) (Upcoming) 
+* [Insect](https://github.com/Zicerite/Gavania-Project/wiki/Class-Insect) 
 * [Archangel](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archangel) 
 * [Archdemon](https://github.com/Zicerite/Gavania-Project/wiki/Class-Archdemon) 
+* [Phoenix](https://github.com/Zicerite/Gavania-Project/wiki/Class-Phoenix) 
 
