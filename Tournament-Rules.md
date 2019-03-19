@@ -2,9 +2,8 @@
 
 #####################################################################################
 Originally Written: July 16th, 2018
-Last Updated: January 28th, 2018
 
-Rules Revisions: 7
+Rules Revisions: 8
 
 Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generator 
 #####################################################################################
@@ -13,13 +12,23 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 
 -Sets: Best of 3, 3 Stocks, 8 Minute Time Limit.
 
--Set Type: Double Elimination.
+-Set Type: Double Elimination. (aka, 2 loses and you're eliminated)
 
--Seating: Seating is randomized.
+-Seating: Seating is randomized. 8 Slots Max
 
 #####################################################################################
 
--=Singles Tournament Rules:=-
+-=Doubles Tournament Setup:=-
+
+-Sets: Best of 3, 3 Stocks, 8 Minute Time Limit.
+
+-Set Type: Single Elimination. (aka, 1 loses and you're team is eliminated)
+
+-Seating: Seating is randomized. 8 Slots Max
+
+#####################################################################################
+
+-=Singles and Doubles Tournament Rules:=-
 
 -Sets vs Match:
 
@@ -30,7 +39,8 @@ Challonge (The Bracket Maker): https://challonge.com/tournament/bracket_generato
 -Illegal Class Selection:
 
 Classes that aren't considered complete enough, such as those without official weapon models, are banned.
-   This includes Citizen, Shadow-Barbarian, and "SpetumArts"
+   This includes Citizen, Shadow-Barbarian, Monk, Fairy, and "SpetumArts"
+     Sea-Turtle doesn't have a weapon model, but is complete enough to be legal to compete.
 
 -Sudden Death:
 
