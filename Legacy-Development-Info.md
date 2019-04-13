@@ -21,9 +21,11 @@ Vg then started experimenting with Class Advancements, which would be the primar
 
 Fighter was removed in 0.1.0 (Unknown date), due to lack of a creative skill with SkillAPI at the time. Leaving with just the other 4 base classes.
 
-In Febuary 5th, 2019, Vg decided the final class, Monk, and stated the following classes that were considered, but cut from the final game.
+On Febuary 5th, 2019, Vg decided the final class, Monk, and stated the following classes that were considered, but cut from the final game.
 * Slime
 * Joker
 * Spider
 * Fighter
 * Florist
+
+On April 13th, 2019, Development on it changed forever. Gavania would be split in 2. A PVP exclusive version, and a Hytale version. The PVP exclusive version would be built on the existing Skillapi assets, along with the PVP data from the Main server. It would not have levels, nor equipment... Just PVP. The Hytale version would be what the Main server used to be, PVP+PVE, and development of Gavania would continue to be developed from there.
